@@ -1,0 +1,8 @@
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+a:hover {
+  background-color: #e03b3b !important;
+  color: white !important;
+}
